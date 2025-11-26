@@ -1,0 +1,12 @@
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/repository/ProductRepository.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/service/CheckoutService.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/service/impl/ProductServiceImpl.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/repository/impl/JdbcProductRepository.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/model/Product.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/util/DbConnection.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/model/Cashier.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/Main.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/service/impl/CheckoutServiceImpl.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/service/ProductService.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/model/Purchase.java
+/Users/developercressco/work/apps/java-cajero/src/main/java/com/iudigital/cajero/model/PurchaseItem.java
