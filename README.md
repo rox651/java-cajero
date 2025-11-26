@@ -12,14 +12,14 @@ Aplicación de consola escrita en Java 17 que demuestra cómo varias cajeras pue
 
 1. Inicia sesión en MySQL y ejecuta el script incluido:
    ```sql
-   SOURCE /Users/developercressco/work/apps/java-cajero/db/schema.sql;
+   SOURCE /java-cajero/db/schema.sql;
    ```
 2. Si tu usuario/contraseña de MySQL no es `root`/`""`, ajusta los valores en `src/main/java/com/iudigital/cajero/util/DbConnection.java`.
 
 ## Compilación
 
 ```bash
-cd /Users/developercressco/work/apps/java-cajero
+cd /java-cajero
 mvn clean package
 ```
 
